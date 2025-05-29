@@ -11,5 +11,10 @@ I could send messages manually, using AT commands, but smstools refused to commu
 According to these pages, the `6` meant a valid registration mode as SMS-only:  
 https://m2msupport.net/m2msupport/atcreg-network-registration/  
 https://onomondo.com/blog/at-command-cgreg/#defined-values  
-So I just patched the extra modes in, compiled it, and now it runs as well as before.
+I patched the extra modes in, compiled it, and now it runs as well as before.
 I actually compiled based on the Debian sources, which were already patched to work correctly and be installable as a `.deb` package.
+
+---
+Update: This patch has been [accepted into Debian unstable][0], so should be available, eventually.
+
+[0]: https://alioth-lists.debian.net/pipermail/debian-mobcom-maintainers/Week-of-Mon-20250526/002281.html
